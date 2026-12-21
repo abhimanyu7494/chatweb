@@ -3,7 +3,7 @@
 export const ENDPOINT = (
   import.meta.env.VITE_API_URL ||
   import.meta.env.VITE_API_ENDPOINT ||
-  "http://localhost:5000"
+  "https://chatweb-jk5a.onrender.com"
 ).replace(/\/+$/, "");
 
 export const getFullFileUrl = (url) => {
